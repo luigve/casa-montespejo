@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Montespejo | Recorrido 360°</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; }
+    body { font-family: Arial, Helvetica, sans-serif; background: #171717; }
+    .tour { position: fixed; inset: 0; width: 100vw; height: 100dvh; overflow: hidden; }
+    .panorama { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    .navigation {
+      position: absolute; z-index: 5; top: 22px; left: 22px;
+      display: flex; flex-direction: column; align-items: flex-start;
+      gap: 9px; max-height: calc(100dvh - 44px); overflow-y: auto;
+      padding: 0 4px 4px 0;
+    }
+    .logo { display: block; width: 190px; height: auto; max-height: 115px; object-fit: contain; object-position: left center; margin: 0 0 22px 0; }
+    .nav-button {
+      display: block; min-width: 272px; max-width: min(340px, calc(100vw - 44px));
+      padding: 13px 24px; border-radius: 5px; background: #176B91; color: #fff;
+      text-decoration: none; font-size: 16px; line-height: 1.25; font-weight: 700;
+      box-shadow: 0 2px 7px rgba(0,0,0,.18);
+    }
+    .nav-button:hover, .nav-button:focus-visible { background: #125675; outline: 2px solid #fff; outline-offset: 2px; }
+    @media (max-width: 600px) {
+      .navigation { top: 12px; left: 12px; gap: 6px; max-height: calc(100dvh - 24px); }
+      .logo { width: 142px; max-height: 82px; margin-bottom: 8px; }
+      .nav-button { min-width: 0; width: max-content; max-width: calc(100vw - 24px); padding: 9px 14px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="tour" aria-label="Recorrido virtual de Casa Montespejo">
+    <iframe
+      class="panorama"
+      src="https://momento360.com/e/u/67a9f73574e348c08519ceffa20a69e4?utm_campaign=embed&amp;utm_source=other&amp;utm_medium=embed&amp;heading=0&amp;pitch=0&amp;field-of-view=75&amp;size=large&amp;display-plan=true"
+      title="Recorrido 360 grados de Casa Montespejo"
+      allow="fullscreen; gyroscope; accelerometer; xr-spatial-tracking"
+      allowfullscreen>
+    </iframe>
+
+    <nav class="navigation" aria-label="Explorar Casa Montespejo">
+      <img class="logo"
+        src="https://lh3.googleusercontent.com/d/1pxomksvWqfQEb69XD7sZIKaRtXAV4c54"
+        alt="Casa Montespejo">
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/habitaciones" target="_blank" rel="noopener">Habitaciones</a>
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/terraza-y-jacuzzi_1" target="_blank" rel="noopener">Terraza y Jacuzzi</a>
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/patio" target="_blank" rel="noopener">Patios</a>
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/comedor" target="_blank" rel="noopener">Comedor</a>
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/ba%C3%B1os-generales-y-pasillo?authuser=0" target="_blank" rel="noopener">Baños generales y pasillos</a>
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/cocina" target="_blank" rel="noopener">Cocina</a>
+      <a class="nav-button" href="https://sites.google.com/view/casamontespejo/sala-tv-juegos" target="_blank" rel="noopener">Sala TV / Juegos</a>
+    </nav>
+  </main>
+</body>
+</html>
